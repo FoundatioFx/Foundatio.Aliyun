@@ -47,6 +47,7 @@ public abstract class AliyunConnectionStringBuilder
             AccessKey = value;
             return true;
         }
+
         if (String.Equals(key, "SecretKey", StringComparison.OrdinalIgnoreCase) ||
             String.Equals(key, "Secret Key", StringComparison.OrdinalIgnoreCase) ||
             String.Equals(key, "SecretAccessKey", StringComparison.OrdinalIgnoreCase) ||
@@ -58,12 +59,14 @@ public abstract class AliyunConnectionStringBuilder
             SecretKey = value;
             return true;
         }
+
         if (String.Equals(key, "EndPoint", StringComparison.OrdinalIgnoreCase) ||
             String.Equals(key, "End Point", StringComparison.OrdinalIgnoreCase))
         {
             Endpoint = value;
             return true;
         }
+
         return false;
     }
 
